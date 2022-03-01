@@ -1,4 +1,4 @@
-Apogaea strives to build community and produce events that promote our Mission statement of supporting a culture of creativity and self-expression. We also promote the 10 Principles of Burning Man. Through the following Code of Conduct, we aim to promote a safe and fun environment for all participants.
+Brulee strives to build community and produce events that promote our Mission statement of supporting a culture of creativity and self-expression. We also promote the 10 Principles of Burning Man. Through the following Code of Conduct, we aim to promote a safe and fun environment for all participants.
 
 At all events organized by Apogaea, participants are responsible for their own behavior and for resolving their own issues.
 Apogaea strongly suggests behaving in a manner that does not make other participants feel unsafe or threatened.
