@@ -2,7 +2,7 @@ Brulee strives to build community and produce events that promote our Mission st
 
 ## Code of Conduct 
 
-At all events organized by Apogaea, participants are responsible for their own behavior and for resolving their own issues.
+At all events organized by Brulee, participants are responsible for their own behavior and for resolving their own issues.
 Apogaea strongly suggests behaving in a manner that does not make other participants feel unsafe or threatened.
 1. Apogaea will not condone any behavior that endangers its ability to hold the annual regional event and other community events.
 1. Participants may report any incident in which another participant is behaving in an abusive, intimidating, threatening, or unsafe manner to a Ranger or BOD member.
